@@ -1,0 +1,31 @@
+/* 480-320 */
+@media (max-width: 321px) {
+
+    /* header */
+    header {
+        padding-inline: 8px;
+    }
+
+    /* home-section1 */
+    .home-section1 {
+        height: 320px;
+    }
+
+    /* most_popular_section */
+    .most_popular_section{
+        padding: 32px 0 32px 8px;
+    }
+
+     /* footer  */
+
+    .footer {
+    padding-block: 32px;
+    flex-direction: column;
+    row-gap: 40px;
+    align-items: center;
+    text-align: center;
+}
+.social_list{
+    justify-content: center;
+}
+}
