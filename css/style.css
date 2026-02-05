@@ -621,39 +621,38 @@ main {
 
     text-transform: uppercase;
     letter-spacing: 4px;
-    
-    position: relative; 
+
+    position: relative;
     display: inline-block;
     width: 100%;
-    
-    background: linear-gradient(
-        to right, 
-        #FFFFFF 10%, 
-        #05BCCA 30%,
-        #478163 35%,
-        #e7965d 50%, 
-        #05BCCA 55%,
-        #95bdc0 60%,
-        #FFFFFF 65%
-    );
+
+    background: linear-gradient(to right,
+            #FFFFFF 10%,
+            #05BCCA 30%,
+            #478163 35%,
+            #e7965d 50%,
+            #05BCCA 55%,
+            #95bdc0 60%,
+            #FFFFFF 65%);
     background-size: 200% auto;
     -webkit-background-clip: text;
     background-clip: text;
     color: transparent;
 
-    animation: 
+    animation:
         premiumEntrance 2s cubic-bezier(0.19, 1, 0.22, 1) forwards,
         shineFlow 4s linear infinite,
         gentlePulse 2.5s ease-in-out infinite alternate;
-    }
+}
 
-    @keyframes premiumEntrance {
+@keyframes premiumEntrance {
     0% {
         opacity: 0;
         filter: blur(15px);
         letter-spacing: 20px;
         transform: translateY(20px) scale(0.9);
     }
+
     100% {
         opacity: 1;
         filter: blur(0);
@@ -663,8 +662,13 @@ main {
 }
 
 @keyframes shineFlow {
-    0% { background-position: 0% center; }
-    100% { background-position: 200% center; }
+    0% {
+        background-position: 0% center;
+    }
+
+    100% {
+        background-position: 200% center;
+    }
 }
 
 @keyframes gentlePulse {
@@ -672,6 +676,7 @@ main {
         text-shadow: 0 0 10px rgba(5, 188, 202, 0);
         transform: scale(1);
     }
+
     100% {
         text-shadow: 0 0 20px rgba(5, 188, 202, 0.6);
         transform: scale(2.4);
@@ -685,7 +690,7 @@ main {
 }
 
 .form_section_title::before {
-    content: "Get in Touch"; 
+    content: "Get in Touch";
     position: absolute;
     top: 0;
     left: 0;
@@ -708,6 +713,7 @@ main {
         letter-spacing: 20px;
         transform: translateY(20px) scale(0.9);
     }
+
     100% {
         opacity: 1;
         filter: blur(0);
@@ -721,6 +727,7 @@ main {
         text-shadow: 0 0 10px rgba(5, 188, 202, 0);
         transform: scale(1);
     }
+
     100% {
         text-shadow: 0 0 20px rgba(5, 188, 202, 0.4);
         transform: scale(1.02);
