@@ -1,0 +1,175 @@
+
+.conact_section_cards {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: 0.5s;
+} 
+
+.contact_section_article:hover .conact_section_cards {
+    transform: scale(1.1);
+}
+
+.contact_section_price_div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.conact_section_article_btn {
+    background-color: #C46A2B;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: 0.3s;
+    padding: 5px 10px;
+}
+
+.conact_section_article_btn:hover {
+    background-color: #e37a32;
+    transform: scale(1.1);
+}
+
+.contact_section_p {
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 24px;
+    line-height: 32px;
+    letter-spacing: 0%;
+    color: #D9D9D9;
+}
+
+.contact_section_div_two {
+    display: flex;
+    align-items: center;
+    column-gap: 32px;
+}
+
+.contact_section_btn {
+    display: flex;
+    column-gap: 33px;
+    font-family: Inter;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    color: #2C4246;
+    background-color: #A1C3C9;
+    width: 160px;
+    border-radius: 4px;
+    border: none;
+}
+
+/* guitar section  */
+
+.contact_section {
+    /* background-color: #1A1A1A; */
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    padding: 96px 94px;
+}
+
+.filter_sort_wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 64px;
+}
+
+.catalog_grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    width: 100%;
+}
+
+.contact_section_article {
+    background-color: #2C4246;
+    width: min(100%, 404px);
+    display: flex;
+    flex-direction: column;
+    /* align-items: center; */
+    /* justify-content: center; */
+    /* flex-shrink: 0; */
+    overflow: hidden;
+    /* row-gap: 16px; */
+    transition: 0.3s;
+}
+
+.card_img_wrapper {
+    width: 100%;
+    height: 298px;
+    overflow: hidden;
+}
+
+.contact_section_cards {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    /* margin-bottom: 16px; */
+}
+
+.card_info_container {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px; 
+}
+
+.price_and_button_row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+/* .contact_section_price_div {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+} */
+
+.contact_section_name {
+    font-family: Inter;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 27px;
+    letter-spacing: 0%;
+    color: #D9D9D9;
+    margin: 0;
+}
+
+.contact_section_price {
+    font-family: Inter;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 27px;
+    letter-spacing: 0%;
+    color: #05BCCA;
+}
+
+.conact_section_article_btn {
+    background-color: #C46A2B;
+    width: 27px;
+    height: 27px;
+    border-radius: 4px;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    cursor: pointer;
+}
+
+.conact_section_article_btn:hover {
+    background-color: #e37a32;
+    transform: scale(1.1);
+}
+
+.conact_section_article_btn img {
+    width: 18px;
+    height: 18px;
+}
+

@@ -33,7 +33,49 @@
 
     /* footer  */
 
-    .footer {
+    footer {
     column-gap: 66px;
 }
+/* *************** catalog page  ****************/
+
+/* guitar section  */
+
+.article_gone_last_three{
+    display: none;
+}
+
+.catalog_grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+.catalog_section{
+    padding: 96px 32px;
+}
+/* pagination_section */
+
+.pagination_section {
+    padding: 64px 393px;
+    align-items: center;
+    justify-content: center;
+}
+    .pagination_section_btn_left,
+    .pagination_section_btn_right {
+        font-size: 0; /* ტექსტი ქრება */
+        padding: 0;
+        width: 40px;
+        justify-content: center;
+    }
+
+    .pagination_section_btn_left img,
+    .pagination_section_btn_right img {
+        width: 16px;
+        height: 16px;
+    }
+
+    /* *************** catalog page  ****************/
+    main{
+        padding-inline: 32px;
+    }
+    
+
 }
